@@ -3,12 +3,14 @@
 ## 主要目标:
 #### 对项目(系统) 进行运行管理
 #### 对项目(系统) 进行开发管理
-
+> 
 ```
-程序  =  数据结构 + 算法
+程序  =  数据结构  + 算法
 系统  =  程序     + 资源
 ```
-## 理解思想 [PPT](https://github.com/xcodecraft/rigger-ng/blob/doc/ppt/rigger2.pdf)
+
+
+## [理解思想](https://github.com/xcodecraft/rigger-ng/blob/doc/ppt/rigger2.pdf)
 
 
 
