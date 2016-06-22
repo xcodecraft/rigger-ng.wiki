@@ -43,9 +43,9 @@ alias srg='sudo $RG_ROOT/rg''
 ```
 
 ## [使用指南] (use_guide.md)
-### [内建res](inner_res.md)
-### [常用res](common_res.md)
-### [扩展module](moduls.md)
-
+## [内建RES](inner_res.md)
+## [常用RES](common_res.md)
+## [扩展module](moduls.md)
+## [FAQ] (faq.md)
 ## [开发指南] (dev_guide.md)
 
