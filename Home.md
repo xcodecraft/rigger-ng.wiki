@@ -47,5 +47,6 @@ alias srg='sudo $RG_ROOT/rg''
 ## [常用RES](common_res.md)
 ## [扩展module](moduls.md)
 ## [FAQ] (faq.md)
+## [模板] (template.md)
 ## [开发指南] (dev_guide.md)
 
