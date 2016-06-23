@@ -34,7 +34,7 @@ rg clean
 
 ### 编辑 run.yaml
 
-### 指令
+### [指令] (command.md)
 ``` shell
 cd <you-project>
     rg conf  -s test -e dev
