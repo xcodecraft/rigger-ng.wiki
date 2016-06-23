@@ -49,6 +49,7 @@ alias srg='sudo $RG_ROOT/rg''
 ## [FAQ] (faq.md)
 ## [模板] (template.md)
 ## [开发指南] (dev_guide.md)
+## [depends](depends.md)
 ## 示例
 [example1](example_prj1.md)
 
