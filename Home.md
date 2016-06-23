@@ -21,7 +21,7 @@
  mkdir ~/devspace ; cd ~/devspace/
  git clone git@github.com:xcodecraft/rigger-ng.git
 ```
-#### 配置[平台环境](doc/rg_env.md)
+#### 配置[平台环境](rg_env.md)
 
 #### 设定alias 方便使用
 ```
