@@ -9,7 +9,7 @@
 ```
 
 
-## [理解思想](https://github.com/xcodecraft/rigger-ng/blob/doc/ppt/rigger2.pdf)
+
 
 
 
