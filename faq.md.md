@@ -21,3 +21,25 @@
 - json 可读性差点
 - xml 繁琐
 
+## 如何防止online环境下，操作了初始化系统的工作
+
+``` yaml
+      - !R.system
+          _name   : "init"
+          _limit :
+              "envs"   : "online"
+              "passwd" : "xyz"
+          _res    :
+              - !R.echo
+                  value         : "limit is pass!"
+```
+
+设置 system的 _limit属性
+* envs   受限的环境
+* passwd  受限下还可执行的可令
+
+``` shell
+rg start -e dev -s init    //run  init system 
+rg start -e online -s init  //ignore init system 
+rg start -e online -s init -p xyz  //run init system 
+```
