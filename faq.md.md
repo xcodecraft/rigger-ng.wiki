@@ -21,13 +21,13 @@
 - json 可读性差点
 - xml 繁琐
 
-## 如何防止online环境下，操作了初始化系统的工作
+## 如何防止demo,online环境下，操作了初始化系统的工作
 
 ``` yaml
       - !R.system
           _name   : "init"
           _limit :
-              "envs"   : "online"
+              "envs"   : "demo,online"
               "passwd" : "xyz"
           _res    :
               - !R.echo
