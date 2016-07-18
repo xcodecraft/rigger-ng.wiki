@@ -2,4 +2,4 @@
 
 ### 支持 R.include 资源
 
-[include](mechanism.md)
+[include](mechanism.md#include)
