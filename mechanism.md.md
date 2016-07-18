@@ -17,4 +17,6 @@ _env:
                     - "/data/x/framework/pylon-ng/rigger/pylon.yaml"
 ```
 
+include 用于引入公共的配置信息
+
 #module
