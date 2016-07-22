@@ -41,7 +41,7 @@ alias srg='sudo $RG_ROOT/rg''
 //1 .使用团队发布工具部署到需析机器
 //2. 执行 setup.sh ./etc/<platform>.py
 ```
-
+## [团队设定] (setup.md)
 ## [使用指南] (use_guide.md)
 ## [内建RES](inner_res.md)
 ## [常用RES](common_res.md)
