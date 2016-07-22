@@ -10,7 +10,7 @@ _env:
                 PRJ_KEY  : "plato"
             - !R.include
                     _path :
-                    - "/data/x/tools/env_setting/env/ayb.yaml"
+                    - "/data/x/tools/env_setting/env/xcodecraft.yaml"
                     - "/data/x/framework/pylon-ng/rigger/pylon.yaml"
 
     - !R.env
@@ -22,7 +22,6 @@ _env:
                 BASE_INCLUDE : "${PRJ_ROOT}/src/logic:${SDK_PATH}"
                 WORK_SPACE   : "/data/${RUN_USER}/plato/work_space/"
                 STORE_GIT    : "/data/${RUN_USER}/plato/store_git/"
-                PUB_SPACE    : "/data/${RUN_USER}/plato/pub_space/"
                 GIT_PATH     : "/usr/local/bin/git"
                 SDK_PATH     : "/data/x/sdks/platform_sdks/plato"
                 ADMIN_PORT : "80"
@@ -31,7 +30,7 @@ _env:
             - !R.path
                 dst  : "${PRJ_ROOT}/conf/used/,${PRJ_ROOT}/tmp"
             - !R.path
-                dst  : "${STORE_GIT},${WORK_SPACE},${PUB_SPACE}"
+                dst  : "${STORE_GIT},${WORK_SPACE}"
                 sudo : True
                 keep : True
 
@@ -41,7 +40,6 @@ _env:
         _res :
             - !R.vars
                 BASE_DOMAIN : "plato.${USER}.dev.xcodecraft.cn"
-                CONFSVC_URL : "api.${BASE_DOMAIN}"
                 REDIS_SPACE : "${USER}"
 
     - !R.env
@@ -50,7 +48,6 @@ _env:
         _res :
             - !R.vars
                 BASE_DOMAIN : "plato.demo.xcodecraft.cn"
-                CONFSVC_URL : "api.${BASE_DOMAIN}"
                 REDIS_SPACE : "demo"
 
 
@@ -60,7 +57,6 @@ _env:
         _res :
             - !R.vars
                 BASE_DOMAIN : "plato.test.xcodecraft.cn"
-                CONFSVC_URL : "api.${BASE_DOMAIN}"
                 REDIS_SPACE : "TEST"
 
     - !R.env
@@ -69,7 +65,6 @@ _env:
         _res :
             - !R.vars
                 BASE_DOMAIN : "plato.lab.xcodecraft.cn"
-                CONFSVC_URL : "api.${BASE_DOMAIN}"
                 REDIS_SPACE : "demo"
 
     - !R.env
@@ -78,7 +73,6 @@ _env:
         _res :
             - !R.vars
                 BASE_DOMAIN : "plato.ci.xcodecraft.cn"
-                CONFSVC_URL : "api.${BASE_DOMAIN}"
                 REDIS_SPACE : "demo"
 
     - !R.env
@@ -143,8 +137,7 @@ _sys:
                             INCLUDE_PATH : "${PRJ_ROOT}/src/logic:${PRJ_ROOT}/src/apps/api:${PRJ_ROOT}/conf/:${SDK_PATH}"
                             API_ENTRY    : "${PRJ_ROOT}/src/apps/api"
                             TAG          : "api"
-                - !R.cmd
-                    cmd : "/usr/bin/curl -H \"host:${DOMAIN}\" \"127.0.0.1:${HTTP_PORT}/monitor\" -X GET ; echo \"\" "
+
 
 
     -  !R.system
