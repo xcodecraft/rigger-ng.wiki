@@ -54,3 +54,5 @@ alias srg='sudo $RG_ROOT/rg''
 [example1](example_prj1.md)
 
 
+# 交流
+QQ群 : 566815276
