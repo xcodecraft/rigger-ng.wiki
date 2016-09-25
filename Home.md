@@ -50,10 +50,9 @@ alias srg='sudo $RG_ROOT/rg''
 ## [模板] (template.md)
 ## [开发指南] (dev_guide.md)
 ## [depends](depends.md)
-## 示例
-[example1](example_prj1.md)
 ## 实践
-[团队配置实践](team_prictce.md)
+[团队配置实践](team_practice.md)
+[rigger示例](example_prj1.md)
 
 
 # 交流
