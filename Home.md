@@ -52,7 +52,10 @@ alias srg='sudo $RG_ROOT/rg''
 ## [depends](depends.md)
 ## 示例
 [example1](example_prj1.md)
+## 实践
+[团队配置实践](team_prictce.md)
 
 
 # 交流
 QQ群 : 566815276
+
