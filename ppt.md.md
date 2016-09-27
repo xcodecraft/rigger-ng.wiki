@@ -34,5 +34,30 @@
 
 ![](https://github.com/xcodecraft/home/blob/master/doc/rigger-ng/rigger-ng.018.jpeg)
 
+![](https://github.com/xcodecraft/home/blob/master/doc/rigger-ng/rigger-ng.019.jpeg)
+
+![](https://github.com/xcodecraft/home/blob/master/doc/rigger-ng/rigger-ng.020.jpeg)
+
+![](https://github.com/xcodecraft/home/blob/master/doc/rigger-ng/rigger-ng.021.jpeg)
+
+![](https://github.com/xcodecraft/home/blob/master/doc/rigger-ng/rigger-ng.022.jpeg)
+
+![](https://github.com/xcodecraft/home/blob/master/doc/rigger-ng/rigger-ng.023.jpeg)
+
+![](https://github.com/xcodecraft/home/blob/master/doc/rigger-ng/rigger-ng.024.jpeg)
+
+![](https://github.com/xcodecraft/home/blob/master/doc/rigger-ng/rigger-ng.025.jpeg)
+
+![](https://github.com/xcodecraft/home/blob/master/doc/rigger-ng/rigger-ng.026.jpeg)
+
+![](https://github.com/xcodecraft/home/blob/master/doc/rigger-ng/rigger-ng.027.jpeg)
+![](https://github.com/xcodecraft/home/blob/master/doc/rigger-ng/rigger-ng.028.jpeg)
+
+
+
+
+
+
+
 
 
