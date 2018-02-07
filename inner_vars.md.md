@@ -1,0 +1,6 @@
+#内建环境变量
+
+PRJ_ROOT
+PRJ_NAME
+BASE_RUN_PATH
+RUN_PATH
