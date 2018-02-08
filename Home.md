@@ -41,19 +41,19 @@ alias srg='sudo $RG_ROOT/rg''
 //1 .使用团队发布工具部署到需析机器
 //2. 执行 setup.sh ./etc/<platform>.py
 ```
-## [团队设定] (setup.md)
-## [使用指南] (use_guide.md)
+## [团队设定](setup.md)
+## [使用指南](use_guide.md)
 ## [内建RES](inner_res.md)
 ## [常用RES](common_res.md)
-## [FAQ] (faq.md)
+## [FAQ](faq.md)
 ## [depends](depends.md)
 # 实践
 ## [团队配置实践](team_practice.md)
 ## [rigger示例](example_prj1.md)
 # 扩展&开发
 ## [扩展module](moduls.md)
-## [开发指南] (dev_guide.md)
-## [模板] (template.md)
+## [开发指南](dev_guide.md)
+## [模板](template.md)
 
 
 # 交流
